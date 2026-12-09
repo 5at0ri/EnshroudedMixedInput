@@ -10,7 +10,7 @@ use a gamepad and mouse **at the same time**, without the game switching between
 ## Installation
 
 1. Download the latest release.
-2. Extract it into the Enshrouded install directory, next to `enshrouded.exe`.
+2. Extract it and copy the dinput8.dll & EnshroudedMixedInput.dll Enshrouded install directory, next to `enshrouded.exe`.
 3. **Steam Deck / Linux (Proton) only:** set the game's launch options to
 
     ```text
